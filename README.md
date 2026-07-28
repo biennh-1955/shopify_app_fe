@@ -1,32 +1,50 @@
-# React + TypeScript + Vite
+## Yêu cầu
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Trước khi chạy dự án, hãy đảm bảo máy của bạn đã cài:
 
-Currently, two official plugins are available:
+- Node.js (khuyến nghị phiên bản mới nhất)
+- npm hoặc yarn
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Cài đặt dependency
 
-## React Compiler
+Di chuyển vào thư mục dự án và chạy:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Chạy dự án ở chế độ phát triển
+
+```bash
+npm run dev
+```
+
+Sau khi chạy, Vite sẽ hiển thị đường dẫn local để bạn mở trên trình duyệt, ví dụ:
+
+```text
+http://localhost:5173/
+```
+
+## Build ứng dụng cho production
+
+```bash
+npm run build
+```
+
+## Xem bản build đã tạo
+
+```bash
+npm run preview
+```
+
+## Kiểm tra code bằng linter
+
+```bash
+npm run lint
+```
+
+## Cấu trúc cơ bản
+
+- src/: chứa mã nguồn chính của ứng dụng
+- public/: chứa tài nguyên tĩnh
+- package.json: khai báo dependency và scripts
