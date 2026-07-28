@@ -1,0 +1,55 @@
+.color-swatch-wrap {
+  position: relative;
+}
+
+.color-swatch-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.color-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #d8d8d8;
+}
+
+.color-label {
+  font-size: 13px;
+  color: #1a1a1a;
+}
+
+.color-popover {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  z-index: 20;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  padding: 12px;
+}
+
+.hex-input-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+.hex-input-row input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  width: 100%;
+  text-transform: uppercase;
+}
